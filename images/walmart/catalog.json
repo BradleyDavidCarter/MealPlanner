@@ -1,6 +1,6 @@
 {
  "store": "walmart",
- "updated": "2026-11-17T09:51:35-06:00",
+ "updated": "2026-12-08T14:00:00-06:00",
  "items": {
   "10294707": {
    "id": "10294707",
@@ -991,6 +991,96 @@
    "width": 400,
    "height": 400,
    "bytes": 29608
+  },
+  "10534042": {
+   "id": "10534042",
+   "name": "Great Value Great Northern Beans, 15.5 oz",
+   "source_url": "https://i5.walmartimages.com/seo/Great-Value-Great-Northern-Beans-15-5-oz-Can_a889c977-1cd6-4acc-8fc1-2355295582fb.4a7eed9079c40e9a6a5592cac3492e25.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/10534042.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 25838
+  },
+  "15610880": {
+   "id": "15610880",
+   "name": "Mission Super Soft White Corn Tortillas, 30 Count",
+   "source_url": "https://i5.walmartimages.com/seo/Mission-Super-Soft-White-Corn-Tortillas-30-Count_36fadb9c-982d-4bbf-b8e1-a5dbaa61a790.a69c2e88aa9e1bd4258e5de746d58948.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/15610880.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 22277
+  },
+  "221339772": {
+   "id": "221339772",
+   "name": "Dawn Ultra Dishwashing Liquid Dish Soap Original Scent, 19.4 oz",
+   "source_url": "https://i5.walmartimages.com/seo/Dawn-Ultra-Dishwashing-Liquid-Dish-Soap-Original-Scent-19-4-fl-oz_9558e289-e989-4a27-aabc-cde650b77fc4.a7782a9edd72ba3c55d4b21ef4cc7299.png",
+   "saved": "2026-12-08",
+   "file": "images/walmart/221339772.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 16049
+  },
+  "256572734": {
+   "id": "256572734",
+   "name": "Applegate Natural Gluten-Free Breaded Chicken Breast Tenders, 16oz (Frozen)",
+   "source_url": "https://i5.walmartimages.com/seo/Applegate-Natural-Gluten-Free-Breaded-Chicken-Breast-Tenders-16oz-Frozen_83eefd3c-515a-4d11-b46c-d47eb61d7abf.b126bd354da836de7abe7a3b6b0a35c9.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/256572734.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 33297
+  },
+  "37257409": {
+   "id": "37257409",
+   "name": "Jovial 100% Organic Gluten-Free Brown Rice Egg Tagliatelle Pasta, 9 oz",
+   "source_url": "https://i5.walmartimages.com/seo/Jovial-100-Organic-Gluten-Free-Brown-Rice-Egg-Tagliatelle-Pasta-9-oz_ae43329b-f803-471c-a656-8a968e1ee751.907e76197613c3ea3cec847e92c78cc9.png",
+   "saved": "2026-12-08",
+   "file": "images/walmart/37257409.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 16722
+  },
+  "44390945": {
+   "id": "44390945",
+   "name": "Fresh Green Bell Pepper, Each",
+   "source_url": "https://i5.walmartimages.com/seo/Fresh-Green-Bell-Pepper-Each_3671a259-ff3d-425b-a9f7-5f467431b0b7.33f893b7fba8deea9c6a1f391da98f9f.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/44390945.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 13656
+  },
+  "44391012": {
+   "id": "44391012",
+   "name": "Fresh Navel Oranges, 4 lb Bag",
+   "source_url": "https://i5.walmartimages.com/seo/Fresh-Navel-Oranges-4-lb-Bag_fde3a905-a587-489d-baf8-399c6a685b03.30b341eb36f6f629e51f36434db8015f.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/44391012.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 26537
+  },
+  "589659824": {
+   "id": "589659824",
+   "name": "Great Value No Salt Added Golden Sweet Whole Kernel Corn, 15.25 oz",
+   "source_url": "https://i5.walmartimages.com/seo/Great-Value-No-Salt-Added-Golden-Sweet-Whole-Kernel-Corn-15-25-oz_e04b0ce9-6d9f-4ab9-8b13-53f0e1f95265.5231778f7e19e380aedee389ea03ea24.png",
+   "saved": "2026-12-08",
+   "file": "images/walmart/589659824.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 31349
+  },
+  "824841960": {
+   "id": "824841960",
+   "name": "All Natural* 93% Lean/7% Fat Lean Ground Beef, 1 lb Tray",
+   "source_url": "https://i5.walmartimages.com/seo/All-Natural-93-Lean-7-Fat-Lean-Ground-Beef-1-lb-Tray_11ba7da4-1727-4e81-89db-53b16af710a5.cf37f2698d44ddd5f447057c1cb18a62.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/824841960.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 27836
   }
  }
 }
