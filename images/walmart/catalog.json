@@ -1,6 +1,6 @@
 {
  "store": "walmart",
- "updated": "2026-12-08T15:00:00-06:00",
+ "updated": "2026-12-08T15:20:00-06:00",
  "items": {
   "10294707": {
    "id": "10294707",
@@ -1141,6 +1141,26 @@
    "width": 400,
    "height": 400,
    "bytes": 28482
+  },
+  "1596923655": {
+   "id": "1596923655",
+   "name": "Lysol All Purpose Cleaner, Multi-Surface Disinfectant Floor Cleaner for Mopping Solution, for Bathroom & Kitchen, Lemon & Sunflower, 28 fl oz",
+   "source_url": "https://i5.walmartimages.com/seo/Lysol-All-Purpose-Cleaner-Multi-Surface-Disinfectant-Floor-Cleaner-for-Mopping-Solution-for-Bathroom-Kitchen-Lemon-Sunflower-28-fl-oz_565d4a32-731a-4287-83e6-4c4a4dd6e538.6e67797f6f8159d7ee0a93ba52200fa9.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/1596923655.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 26094
+  },
+  "17987863392": {
+   "id": "17987863392",
+   "name": "ARM & HAMMER Plus OxiClean Ultra Stain Fighters Liquid Detergent, Fresh Scent, 96.2 Fl Oz",
+   "source_url": "https://i5.walmartimages.com/seo/ARM-HAMMER-Plus-OxiClean-Ultra-Stain-Fighters-Liquid-Detergent-Fresh-Scent-96-2-Fl-Oz_8e52f935-07db-4e3c-bc86-872d48a2f8d2.bb30f0fd07d9a7a794f3588edd31aa9a.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/17987863392.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 24021
   }
  }
 }
