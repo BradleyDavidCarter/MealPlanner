@@ -1,6 +1,6 @@
 {
  "store": "walmart",
- "updated": "2026-12-08T14:00:00-06:00",
+ "updated": "2026-12-08T15:00:00-06:00",
  "items": {
   "10294707": {
    "id": "10294707",
@@ -1081,6 +1081,66 @@
    "width": 400,
    "height": 400,
    "bytes": 27836
+  },
+  "938095010": {
+   "id": "938095010",
+   "name": "Great Value Automatic Dishwasher Gel, Lemon Scent, 75 oz",
+   "source_url": "https://i5.walmartimages.com/seo/Great-Value-Automatic-Dishwasher-Gel-Lemon-Scent-75-Ounce-1-Count_416c4b57-d5fb-445c-83a0-18d728d74cca.481658133f9af133dd7f5ce01cb82db3.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/938095010.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 14775
+  },
+  "14711871": {
+   "id": "14711871",
+   "name": "Lysol Disinfectant Spray, Crisp Linen, 19 oz",
+   "source_url": "https://i5.walmartimages.com/seo/Lysol-Disinfectant-Spray-Sanitizing-and-Antibacterial-Spray-For-Disinfecting-and-Deodorizing-Crisp-Linen-19-Fl-Oz_d33a17df-4e9e-43b8-848e-cc1ba28a4d8c.68d353b7e02f11c7d256f62023094f48.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/14711871.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 20026
+  },
+  "12443828": {
+   "id": "12443828",
+   "name": "Clorox Disinfecting Wipes, Bleach Free, Fresh Scent, 75 Count",
+   "source_url": "https://i5.walmartimages.com/seo/Clorox-Disinfecting-Wipes-Bleach-Free-Cleaner-Fresh-Scent-75-Count-Single-Pack_9897e190-bdf1-413c-a30a-2fc47ac18c5f.399876e910a6a3f726ab81929eebf775.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/12443828.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 22777
+  },
+  "17322413928": {
+   "id": "17322413928",
+   "name": "Boka Fluoride-Free Nano-Hydroxyapatite Toothpaste, Ela Mint, 3.4 fl oz",
+   "source_url": "https://i5.walmartimages.com/seo/Boka-Fluoride-Free-Toothpaste-Nano-Hydroxyapatite-Toothpaste-Appropriate-for-Sensitive-Teeth-Ela-Mint-Flavor-3-4-fl-oz_6145a4dc-497b-4c5c-bbee-f46d893f5bc0.eafdaa46416764d7b53451613dd61a16.png",
+   "saved": "2026-12-08",
+   "file": "images/walmart/17322413928.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 12440
+  },
+  "825695219": {
+   "id": "825695219",
+   "name": "Softsoap Soothing Clean Liquid Hand Soap Refill, Aloe Vera Fresh Scent, 50 fl oz",
+   "source_url": "https://i5.walmartimages.com/seo/Softsoap-Soothing-Clean-Liquid-Hand-Soap-Aloe-Vera-Fresh-Scent-50-fl-oz_13c11672-fd44-4f1e-be87-d1cce0cdf4b2.b2fbf2c017d6456ad6d5a2bd3420dbd4.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/825695219.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 16510
+  },
+  "2256269856": {
+   "id": "2256269856",
+   "name": "ARM & HAMMER Sensitive Skin Plus Fresh Scent Liquid Laundry Detergent 105 fl oz",
+   "source_url": "https://i5.walmartimages.com/seo/ARM-HAMMER-Sensitive-Skin-Liquid-Laundry-Detergent-Soap-Fresh-Scent-105-fl-oz-105-Loads_f24ed90f-2d59-426c-a009-fb0b7753f07f.43cbe0a6dc2b221fdb4b4502cea85eec.jpeg",
+   "saved": "2026-12-08",
+   "file": "images/walmart/2256269856.jpg",
+   "width": 400,
+   "height": 400,
+   "bytes": 28482
   }
  }
 }
